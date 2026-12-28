@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galaksi Bahasa Pemrograman</title>
+  <link rel="icon" type="image/png" href="bima sakti.png">
+  <link rel="shortcut icon" type="image/png" href="bima sakti.png">
+  <link rel="apple-touch-icon" href="bima sakti.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bima Sakti bahasa pemrograman</h1>
+    <p>Klik planet untuk detailnya, tahan dan geser untuk memindahkan galaksi.</p>
+    <button id="jeda" type="button">Jeda orbit</button>
+  </header>
+
+  <main>
+    <div id="langit">
+      <canvas id="galaksi" aria-hidden="true"></canvas>
+    </div>
+
+    <aside id="panel" aria-live="polite" aria-hidden="true">
+      <button id="tutup-panel" type="button" aria-label="Tutup keterangan">×</button>
+      <h2 id="nama">Pusat galaksi</h2>
+      <p id="peran">Semua berawal dari logika.</p>
+      <p id="isi">Komputer hanya mengerti kode mesin. Bahasa pemrograman membantu manusia menulis perintah, lalu diterjemahkan agar bisa dijalankan komputer.</p>
+      <pre><code id="kode">masukan → proses → keluaran</code></pre>
+    </aside>
+  </main>
+
+  <section id="intro-galaksi" aria-label="Kisah terbentuknya Galaksi Bima Sakti">
+    <div class="intro-ruang"></div>
+    <div class="intro-bintang" aria-hidden="true"></div>
+    <canvas id="intro-galaksi-canvas" aria-hidden="true"></canvas>
+    <div class="kilatan-tabrakan" aria-hidden="true"></div>
+    <div class="intro-narasi">
+      <p class="narasi narasi-1">JAUH DI MASA AWAL ALAM SEMESTA</p>
+      <p class="narasi narasi-2">Galaksi-galaksi purba saling mendekat...</p>
+      <p class="narasi narasi-3">Gravitasi menyatukan bintang, gas, dan debu kosmik.</p>
+      <p class="narasi narasi-4">Dari proses panjang itu, terbentuklah...</p>
+      <h1 class="narasi narasi-5">GALAKSI BIMA SAKTI</h1>
+      <p class="narasi narasi-6">Rumah bagi Matahari, Bumi, dan planet-planet bahasa pemrograman.</p>
+    </div>
+    <button id="lewati-intro" type="button">Lewati pembukaan</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
